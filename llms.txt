@@ -9,7 +9,7 @@ Contact: shiraz.shafqat1@gmail.com · https://www.linkedin.com/in/m-shiraz-shafq
 ### Revenue and measurement
 
 - [Which searches actually sell](https://mshirazshafqat.github.io/case-studies/which-searches-sell.html): 87% of the search terms that converted in paid search had no organic ranking at all, and they took 26% of the non-brand ad budget.
-- [How much does the blog sell](https://mshirazshafqat.github.io/case-studies/content-revenue.html): for the same 90 days, the GA4 tracking credited content with 12 times the orders Shopify did. Purchases by blog readers reached 3.4% of store revenue.
+- [How much does the blog sell](https://mshirazshafqat.github.io/case-studies/content-revenue.html): for the same 90 days, the GA4 tracking credited content with 12 times the orders Shopify did. Purchases by blog readers reached 3.49% of store revenue.
 - [What is SEO worth](https://mshirazshafqat.github.io/case-studies/what-seo-is-worth.html): a year of organic Google clicks was worth 3.8 to 5.5 times the cost of the SEO role, priced at what AVEA itself pays Google Ads per click.
 - [Is AI shrinking search](https://mshirazshafqat.github.io/case-studies/dach-share-of-search.html): the CEO suspected AI was shrinking search in AVEA's category. The data showed the category was growing, and from my first month to October 2026 AVEA's share of it rose from 2.23% to 2.91%.
 - [Why is organic traffic falling](https://mshirazshafqat.github.io/case-studies/organic-traffic-diagnosis.html): DACH longevity search demand grew 21% in a year while AVEA's Google clicks fell 36%. The analysis showed where the loss sat and what didn't cause it: brand ad spend did not track brand organic clicks (r = 0.05).
