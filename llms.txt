@@ -1,0 +1,42 @@
+# Muhammad Shiraz Shafqat
+
+> Head of SEO & AI Search. Technical SEO, GEO/AEO and e-commerce growth. Based in Lahore, open to remote roles and relocation to Europe.
+
+Contact: shiraz.shafqat1@gmail.com · https://www.linkedin.com/in/m-shiraz-shafqat/
+
+## Case studies
+
+### Revenue and measurement
+
+- [Which searches actually sell](https://mshirazshafqat.github.io/case-studies/which-searches-sell.html): 87% of the search terms that converted in paid search had no organic ranking at all, and they took 26% of the non-brand ad budget.
+- [How much does the blog sell](https://mshirazshafqat.github.io/case-studies/content-revenue.html): for the same 90 days, the GA4 tracking credited content with 12 times the orders Shopify did. Purchases by blog readers reached 3.4% of store revenue.
+- [What is SEO worth](https://mshirazshafqat.github.io/case-studies/what-seo-is-worth.html): a year of organic Google clicks was worth 3.8 to 5.5 times the cost of the SEO role, priced at what AVEA itself pays Google Ads per click.
+- [Is AI shrinking search](https://mshirazshafqat.github.io/case-studies/dach-share-of-search.html): the CEO suspected AI was shrinking search in AVEA's category. The data showed the category was growing, and from my first month to October 2026 AVEA's share of it rose from 2.23% to 2.91%.
+- [Why is organic traffic falling](https://mshirazshafqat.github.io/case-studies/organic-traffic-diagnosis.html): DACH longevity search demand grew 21% in a year while AVEA's Google clicks fell 36%. The analysis showed where the loss sat and what didn't cause it: brand ad spend did not track brand organic clicks (r = 0.05).
+- [One weekly report the CEO could run the channel on](https://mshirazshafqat.github.io/case-studies/weekly-ceo-reporting.html): one email every week that told the CEO and ten colleagues how search was performing: store revenue, content revenue, brand versus non-brand, share of search, AI visibility and AI-channel sales.
+
+### AI search
+
+- [What does ChatGPT actually search for](https://mshirazshafqat.github.io/case-studies/chatgpt-fan-out-study.html): captured 6,081 searches ChatGPT ran behind 1,703 prompts in English, German and Italian. AVEA was absent from 39% of those prompts and winning only 15%.
+- [Measuring AI visibility you can trust, and fixing who AI thinks AVEA is](https://mshirazshafqat.github.io/case-studies/ai-visibility-entity.html): the AI-visibility tool was counting other companies called AVEA. More than 50 of its US "mentions" were a discontinued medical ventilator, a former Turkish telecom brand and a range of camera bags.
+- [Getting a supplement brand sold inside ChatGPT, Copilot and the Shop app](https://mshirazshafqat.github.io/case-studies/agentic-storefront.html): shoppers arriving from ChatGPT converted at up to 6.2%, and ChatGPT brought 84% of AVEA's AI-assistant referrals.
+
+### Site architecture and technical SEO
+
+- [Technical rebuild of a Shopify store and a WordPress content site](https://mshirazshafqat.github.io/case-studies/technical-rebuild.html): only 26% of the store's crawled URLs and 3% of the content site's were indexable. After the rebuild, organic sessions were up 47.7% on the previous 90 days.
+- [Rebuilding two content sites](https://mshirazshafqat.github.io/case-studies/content-architecture-rebuild.html): AVEA's main content site had run for years with no pillar and cluster structure and no keyword mapped to any article. I gave each of its 207 articles a target keyword, built 8 pillar hub pages and fixed 726 internal links. I also turned a second, 98-post site into a five-language publication in about a week.
+- [Launching a fifth language and rebuilding a five-language glossary](https://mshirazshafqat.github.io/case-studies/spanish-edition-glossary.html): launched the Spanish edition of AVEA's content hub, which had Spanish articles but no Spanish homepage, menus, glossary or tracking. Rebuilt the ingredients glossary so all 345 pages across five languages have a search description.
+- [Content site clean-up and Release 1, run with the developer](https://mshirazshafqat.github.io/case-studies/release-1-content-cleanup.html): 70 old URLs that dropped visitors on the homepage now go to the right page. One forgotten redirect rule alone had sent 6,331 visits to the homepage.
+- [Fixing the Swiss customer journey](https://mshirazshafqat.github.io/case-studies/swiss-customer-journey.html): 190 links across 133 articles sent Swiss readers to products AVEA doesn't sell in Switzerland, where they hit a dead end.
+
+### Content at scale
+
+- [Translate the winners](https://mshirazshafqat.github.io/case-studies/translate-the-winners.html): an Italian translation went from 12 to 313 clicks in five weeks (26 times) and reached position 4.3, ahead of the English original another writer had published about two years earlier.
+- [Scaling content safely](https://mshirazshafqat.github.io/case-studies/editorial-qa-system.html): raised content output from 1–2 to 8–15 articles a week in three languages, with every claim checked against the company knowledge base.
+
+### Strategy and research
+
+- [Search data for product and launch decisions](https://mshirazshafqat.github.io/case-studies/search-data-product-research.html): all three of the top-ranked candidates for AVEA's next standalone product were ingredients I added to the CSO's shortlist.
+- [Link building and digital PR without a link budget](https://mshirazshafqat.github.io/case-studies/link-building-digital-pr.html): built the SEO and AI-search playbook behind AVEA's paid publisher placements, and earned links from Swiss clinics and a Singapore partner site.
+- [Should we buy it](https://mshirazshafqat.github.io/case-studies/acquisition-assessment.html): The CEO asked whether to acquire a content platform in AVEA's category. I checked the seller's figures and gave a data-based estimate of 2.3–2.6 times annual profit, well below most of the asking range.
+
