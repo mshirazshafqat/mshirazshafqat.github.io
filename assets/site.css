@@ -131,3 +131,18 @@ body{font-size:16px}
 .glance{grid-template-columns:minmax(0,1fr);gap:8px}
 .pn a{max-width:100%}
 }
+
+/* evidence */
+.evidence{margin-top:36px;border-top:2px solid var(--ink);padding-top:20px}
+.shot{margin:0 0 28px}
+.shot img{display:block;width:100%;border:1px solid var(--rule)}
+.shot figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.chart-sos svg{width:100%;height:auto;display:block;background:var(--soft)}
+.chart-sos text{font:12px Inter,system-ui,sans-serif;fill:var(--mute)}
+.chart-sos .gl{stroke:var(--rule);stroke-width:1}
+.chart-sos .era{fill:color-mix(in srgb,var(--teal) 10%,transparent)}
+.chart-sos .ln{fill:none;stroke:var(--teal);stroke-width:2.5}
+.chart-sos .d{fill:var(--teal)}
+.chart-sos .k{fill:var(--bg);stroke:var(--teal);stroke-width:3}
+.chart-sos .lab{fill:var(--teal);font-weight:600}
+.chart-sos .val{fill:var(--ink);font-weight:700;font-size:14px}
