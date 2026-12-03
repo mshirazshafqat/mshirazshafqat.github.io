@@ -61,7 +61,7 @@ p{margin:0 0 1em}
 /* ledger rows */
 .feat>h2,.theme .th{max-width:1240px}
 .rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,56px);border-top:2px solid var(--ink)}
-.row{display:grid;grid-template-columns:minmax(7.5em,auto) minmax(0,1fr);gap:18px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.row{display:grid;grid-template-columns:minmax(7.5em,auto) minmax(0,1fr);gap:18px;align-items:center;align-content:start;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
 .row .num{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;font-size:clamp(26px,2.6vw,34px);color:var(--teal);white-space:nowrap;line-height:1}
 .row .txt{display:grid;gap:2px}
 .row .t{font-weight:600;font-size:18px}
