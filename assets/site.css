@@ -146,3 +146,17 @@ body{font-size:16px}
 .chart-sos .k{fill:var(--bg);stroke:var(--teal);stroke-width:3}
 .chart-sos .lab{fill:var(--teal);font-weight:600}
 .chart-sos .val{fill:var(--ink);font-weight:700;font-size:14px}
+.career{gap:0}
+.career figcaption{margin-bottom:8px}
+.cr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;padding:14px 0;border-top:1px solid color-mix(in srgb,var(--onband) 25%,transparent);color:var(--onband);text-decoration:none}
+.cr .co{font-weight:700;font-size:17px}
+.cr .ro,.cr .wh{grid-column:1;font-size:14px;opacity:.85}
+.cr .cn{grid-column:2;grid-row:1/span 2;font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;font-size:clamp(22px,2.2vw,28px);text-align:right;white-space:nowrap}
+.cr .cc{grid-column:2;grid-row:3;font-size:13px;opacity:.85;text-align:right;max-width:22ch;justify-self:end}
+.cr:hover .co{text-decoration:underline}
+.grp{margin-top:28px}
+.grp h3{font-size:20px;margin:0 0 10px}
+.grp h3 a{color:var(--ink)}
+.grp h3 span{display:block;font:500 14px Inter,system-ui,sans-serif;color:var(--mute);margin-top:4px}
+.theme>.chart{margin:0 0 24px;max-width:720px}
+@media (max-width:600px){.cr{grid-template-columns:minmax(0,1fr)}.cr .cn,.cr .cc{grid-column:1;grid-row:auto;text-align:left;justify-self:start;max-width:none}.cr .cn{margin-top:6px}}
